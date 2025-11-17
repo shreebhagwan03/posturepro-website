@@ -5,35 +5,23 @@ import { Facebook, Instagram, Twitter, Mail } from 'lucide-react'
 import { motion } from 'framer-motion'
 
 export default function Footer() {
-  const container = {
-    hidden: { opacity: 0, y: 30 },
-    visible: {
-      opacity: 1,
-      y: 0,
-      transition: { staggerChildren: 0.2, duration: 0.6 },
-    },
-  }
-
-  const item = {
-    hidden: { opacity: 0, y: 20 },
-    visible: {
-      opacity: 1,
-      y: 0,
-      transition: { type: 'spring', stiffness: 120, damping: 12 },
-    },
-  }
-
   return (
     <motion.footer
       className="bg-green-100 border-t border-gray-100 overflow-hidden"
-      initial="hidden"
-      whileInView="visible"
+      initial={{ opacity: 0, y: 30 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.6 }}
       viewport={{ once: true }}
-      variants={container}
     >
       <div className="max-w-7xl mx-auto px-6 py-12 grid md:grid-cols-4 gap-8 text-gray-700">
+
         {/* Brand Section */}
-        <motion.div variants={item} whileHover={{ scale: 1.03 }}>
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5 }}
+          whileHover={{ scale: 1.03 }}
+        >
           <h2 className="text-2xl font-bold text-green-600 mb-3 cursor-pointer hover:scale-105 transition-transform duration-300">
             PosturePro
           </h2>
@@ -43,7 +31,11 @@ export default function Footer() {
         </motion.div>
 
         {/* Quick Links */}
-        <motion.div variants={item}>
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5 }}
+        >
           <h3 className="font-semibold text-gray-900 mb-3">Quick Links</h3>
           <ul className="space-y-2">
             {[
@@ -67,7 +59,11 @@ export default function Footer() {
         </motion.div>
 
         {/* Support */}
-        <motion.div variants={item}>
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5 }}
+        >
           <h3 className="font-semibold text-gray-900 mb-3">Support</h3>
           <ul className="space-y-2">
             {[
@@ -81,16 +77,18 @@ export default function Footer() {
                 whileHover={{ x: 5, color: '#16a34a' }}
                 transition={{ type: 'spring', stiffness: 200 }}
               >
-                <a href="#" className="transition">
-                  {text}
-                </a>
+                <a href="#" className="transition">{text}</a>
               </motion.li>
             ))}
           </ul>
         </motion.div>
 
         {/* Social Links */}
-        <motion.div variants={item}>
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5 }}
+        >
           <h3 className="font-semibold text-gray-900 mb-3">Follow Us</h3>
           <div className="flex gap-4">
             {[
