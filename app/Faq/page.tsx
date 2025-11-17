@@ -56,7 +56,7 @@ export default function FAQPage() {
   return (
         <div className='bg-gradient-to-br from-green-200 via-white to-green-100'>
 
-    <main className="max-w-4xl mx-auto px-6 py-24 text-gray-800">
+    <main className="max-w-4xl mx-auto px-6 py-24 pt-28 sm:pt-32 pb-12 text-gray-800">
       {/* Header */}
       <motion.section
         className="text-center mb-16"

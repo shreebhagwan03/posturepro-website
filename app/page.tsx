@@ -30,7 +30,7 @@ export default function Home() {
   }
 
   return (
-    <main className="mt-10 bg-gradient-to-br from-green-200 via-white to-green-100 ">
+    <main className="mt-10 bg-gradient-to-br  from-green-200 via-white to-green-100 ">
 
 <section className=" flex flex-col md:flex-row items-center justify-between max-w-7xl mx-auto px-6 py-24">
 
