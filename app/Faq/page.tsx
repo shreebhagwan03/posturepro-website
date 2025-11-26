@@ -147,6 +147,38 @@ export default function FAQPage() {
           </motion.a>
         </motion.div>
       </main>
+      {/* ================= TESTIMONIALS ================= */}
+<section className="py-20 bg-gradient-to-tr from-green-100 to-white">
+  <div className="max-w-6xl mx-auto px-6 text-center">
+
+    <motion.h2
+      className="text-3xl sm:text-4xl font-bold text-gray-800 mb-12"
+      initial={{ opacity: 0, y: -20 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.6 }}
+    >
+      What Customers Are Saying
+    </motion.h2>
+
+    <div className="grid md:grid-cols-3 gap-6">
+      {[
+        { text: "PosturePro improved my back in just 2 weeks!", author: "Sarah M." },
+        { text: "Comfortable & effective, I wear it daily.", author: "John D." },
+        { text: "Highly recommended for anyone with desk jobs.", author: "Emma W." },
+      ].map((item, i) => (
+        <motion.div
+          key={i}
+          className="bg-white p-6 rounded-2xl shadow-md"
+          whileHover={{ scale: 1.03 }}
+        >
+          <p className="text-gray-700 italic mb-4">“{item.text}”</p>
+          <div className="text-green-700 font-semibold text-right">{item.author}</div>
+        </motion.div>
+      ))}
+    </div>
+  </div>
+</section>
+
     </div>
   )
 }
